@@ -1,5 +1,4 @@
 # Example Redux State
-herrrooooo
 
 ```javascript
 {
@@ -152,3 +151,15 @@ herrrooooo
 }
 
 ```
+
+
+## Home Page, non logged in user
+state: {
+session: {}
+servers: {}
+currentServer: {}
+dmRooms: {}
+}
+
+
+
