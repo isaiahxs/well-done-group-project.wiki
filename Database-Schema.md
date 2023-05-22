@@ -53,3 +53,4 @@
 * `userId` references `users` table
 * `storyId` references `stories` table
 * `commentId` references `comments` table
+* NOTE: users can leave _multiple_ claps on a singular story!
