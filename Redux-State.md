@@ -2,15 +2,12 @@
 
 
 
-# Home Page, 
-## non logged in user
 state: {
-    session: {}
-    servers: {}
-    currentServer: {}
-    dmRooms: {}
+session: {}
+servers: {}
+currentServer: {}
+dmRooms: {}
 }
-
 
 
 
