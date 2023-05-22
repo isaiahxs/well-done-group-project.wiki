@@ -20,19 +20,21 @@ state: {
    servers: { serverId : { serverId : int, serverName : string, serverImage : string }, serverId: { serverId : int, serverName : string,          
    serverImage : string }, serverId: { serverId : int, serverName : string, serverImage : string } }
    currentServer: {}
-   dmRooms: { dmRoomId: { 
-                dmRoomId:int, 
-                dmRoomMembers: [] 
-            },
-            { dmRoomId:     
-                { dmRoomId : int,
-                  dmRoomMembers : []
-                }, 
-                { dmRoomId : {     
-                        dmRoomId : int, 
-                        dmRoomMembers : [] 
-                } 
-            }
+   dmRooms: { 
+        dmRoomId: { 
+            dmRoomId:int, 
+            dmRoomMembers: [] 
+        },
+        { 
+        dmRoomId: { 
+            dmRoomId : int,
+            dmRoomMembers : []
+        }, 
+        { dmRoomId : {     
+            dmRoomId : int, 
+            dmRoomMembers : [] 
+        } 
+      }
    }
 ```
 # Clicking on a server
