@@ -1,4 +1,4 @@
- # **Database Schema**
+ # **Schema Diagram**
 
 ![db schema medium clone](https://github.com/isaiahxs/well-done/assets/106289871/759a11d7-a2b1-4eca-b81f-0038f84d67f8)
 
