@@ -1,14 +1,17 @@
 # Example Redux State
 
 
+#Home Page 
 
+## Non logged in user
+```
 state: {
 session: {}
 servers: {}
 currentServer: {}
 dmRooms: {}
 }
-
+```
 
 
 
