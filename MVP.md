@@ -11,7 +11,7 @@ Well-Done, a Medium clone, is a website for users to share stories, engage in di
 
 2. Stories
    - Logged-in users can post stories.
-   - Logged-in users can edit and delete their own stories.
+   - Logged-in users can edit and delete their **own** stories.
    - All users can view a selection of stories.
    - If the user is logged in and following authors, then a personalized feed will display (see #4).
 
@@ -26,12 +26,12 @@ Well-Done, a Medium clone, is a website for users to share stories, engage in di
    - Users can see the latest stories from the authors they follow in their feed.
 
 5. Claps
-   - Logged-in users can give claps to stories and comments.
+   - Logged-in users can give _multiple_ claps to stories and comments.
    - Logged-in users can remove their own claps from stories and comments.
    - All users can see the number of claps on a story or comment.
    - The author of a story cannot comment or clap their own story.
 
-6. FauxTags (Bonus Feature)
+6. Tags (Bonus Feature)
    - Logged-in users can add tags to their stories.
    - Users can click on tags to view a list of recent stories that contain that tag.
 
