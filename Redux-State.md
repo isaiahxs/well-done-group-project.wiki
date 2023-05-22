@@ -1,5 +1,23 @@
 # Example Redux State
 
+
+
+## Home Page, non logged in user
+state: {
+session: {}
+servers: {}
+currentServer: {}
+dmRooms: {}
+}
+
+
+* test star *
+** double star **
+
+
+
+
+
 ```javascript
 {
    users: {
@@ -151,15 +169,5 @@
 }
 
 ```
-
-
-## Home Page, non logged in user
-state: {
-session: {}
-servers: {}
-currentServer: {}
-dmRooms: {}
-}
-
 
 
