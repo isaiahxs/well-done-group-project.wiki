@@ -5,7 +5,7 @@
 
 ## Non logged in user
 ```
-   state: {
+state: {
    session: {}
    servers: {}
    currentServer: {}
@@ -16,11 +16,24 @@
 # After Logging In
 ```
 state: {
-session: { user: {userId: int, username: string, profileImage: string}}
-servers: { serverId : { serverId : int, serverName : string, serverImage : string }, serverId: { serverId : int, serverName : string, serverImage : string }, serverId: { serverId : int, serverName : string, serverImage : string } }
-currentServer: {}
-dmRooms: { dmRoomId: { dmRoomId:int, dmRoomMembers: [] }, { dmRoomId: { dmRoomId : int, dmRoomMembers : [] }, { dmRoomId : { dmRoomId : int, dmRoomMembers : [] } }
-}
+   session: { user: {userId: int, username: string, profileImage: string}}
+   servers: { serverId : { serverId : int, serverName : string, serverImage : string }, serverId: { serverId : int, serverName : string,          
+   serverImage : string }, serverId: { serverId : int, serverName : string, serverImage : string } }
+   currentServer: {}
+   dmRooms: { dmRoomId: { 
+                dmRoomId:int, 
+                dmRoomMembers: [] 
+            },
+            { dmRoomId:     
+                { dmRoomId : int,
+                  dmRoomMembers : []
+                }, 
+                { dmRoomId : {     
+                        dmRoomId : int, 
+                        dmRoomMembers : [] 
+                } 
+            }
+   }
 ```
 # Clicking on a server
 ```
