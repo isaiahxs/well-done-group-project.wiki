@@ -102,7 +102,7 @@ As a logged-in user, I want to be able to delete my own stories.
 
 ## Commenting on Stories
 
-### Post Comment
+### Create Comment
 
 As a logged-in user, I want to be able to post comments on stories.
 
