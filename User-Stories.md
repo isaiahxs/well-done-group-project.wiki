@@ -113,6 +113,17 @@ As a logged-in user, I want to be able to post comments on stories.
   - I expect to be able to submit my comment by clicking a "Post" button.
     - So that I can engage in discussions and share my thoughts on the story.
 
+### Read Comment
+
+As a logged-in user, I want to be able to view comments on stories
+
+**Scenario:**
+
+-When I'm viewing a story:
+    - I expect to see a list of comments associated with the story
+    - Each comment should display the content, author, and timestamp
+      - So that I can read and understand the discussions and opinions on the story
+
 ### Update Comment
 
 As a logged-in user, I want to be able to edit my own comments on stories.
