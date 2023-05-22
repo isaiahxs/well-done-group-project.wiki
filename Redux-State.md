@@ -7,7 +7,7 @@
 ```
 state: {
    session: {},
-   servers: {},
+   stories: {},
    currentServer: {},
    dmRooms: {}
 }
