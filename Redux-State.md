@@ -6,9 +6,9 @@
 ## Non logged in user
 ```
 state: {
-   session: {}
-   servers: {}
-   currentServer: {}
+   session: {},
+   servers: {},
+   currentServer: {},
    dmRooms: {}
 }
 ```
@@ -16,45 +16,88 @@ state: {
 # After Logging In
 ```
 state: {
-   session: { user: {userId: int, username: string, profileImage: string}}
-   servers: { serverId : { serverId : int, serverName : string, serverImage : string }, serverId: { serverId : int, serverName : string,          
-   serverImage : string }, serverId: { serverId : int, serverName : string, serverImage : string } }
-   currentServer: {}
+   session: { 
+       user: {userId: int, username: string, profileImage: string}
+   },
+   servers: { 
+       serverId : { serverId : int, serverName : string, serverImage : string }, 
+       // more servers...
+   },
+   currentServer: {},
    dmRooms: { 
-        dmRoomId: { 
-            dmRoomId:int, 
-            dmRoomMembers: [] 
-        },
-        { 
-        dmRoomId: { 
-            dmRoomId : int,
-            dmRoomMembers : []
-        }, 
-        { dmRoomId : {     
-            dmRoomId : int, 
-            dmRoomMembers : [] 
-        } 
-      }
+       dmRoomId: { 
+           dmRoomId:int, 
+           dmRoomMembers: [] 
+       },
+       // more dmRooms...
    }
+}
+
 ```
 # Clicking on a server
 ```
 state: {
-session: { user: {userId: int, username: string, profileImage: string}}
-servers: {serverId: {serverId: int, serverName: string, serverImage: string}, serverId: {serverId: int, serverName: string, serverImage: string}, serverId: {serverId: int, serverName: string, serverImage: string} }
-currentServer: { serverId: { serverId : int, serverName: string, serverImage : string, serverChannels : { channelId : { channelId : int, channelName : string }, channelId: { channelId: int, channelName : string } }, serverMembers : {membersObj}, currentChannel : { channelId : { channelObj } }
-dmRooms: {dmRoomId: {dmRoomId:int, dmRoomMembers: []}, {dmRoomId: {dmRoomId:int, dmRoomMembers: []}, {dmRoomId: {dmRoomId:int, dmRoomMembers: []}}
+   session: { 
+       user: {userId: int, username: string, profileImage: string}
+   },
+   servers: {
+       serverId: {serverId: int, serverName: string, serverImage: string},
+       // more servers...
+   },
+   currentServer: { 
+       serverId: { 
+           serverId : int, 
+           serverName: string, 
+           serverImage : string, 
+           serverChannels : { 
+               channelId : { channelId : int, channelName : string }, 
+               // more channels...
+           }, 
+           serverMembers : {membersObj}, 
+           currentChannel : { channelId : { channelObj } }
+       }
+   },
+   dmRooms: {
+       dmRoomId: {dmRoomId:int, dmRoomMembers: []}, 
+       // more dmRooms...
+   }
 }
+
 ```
 # Clicking on a channel
 ```
 state: {
-session: { user: {userId: int, username: string, profileImage: string}}
-servers: {serverId: {serverId: int, serverName: string, serverImage: string}, serverId: {serverId: int, serverName: string, serverImage: string}, serverId: {serverId: int, serverName: string, serverImage: string} }
-currentServer: { serverId: { serverId : int, serverName: string, serverImage : string, serverChannels : { channelId : { channelId : int, channelName : string }, channelId: { channelId: int, channelName : string } }, serverMembers : {membersObj}, currentChannel : { channelId : { channelObj } }
-dmRooms: {dmRoomId: {dmRoomId:int, dmRoomMembers: []}, {dmRoomId: {dmRoomId:int, dmRoomMembers: []}, {dmRoomId: {dmRoomId:int, dmRoomMembers: []}}
-messages: {channelId: int, channelMessages: [{messageId: int}]}
+   session: { 
+       user: {userId: int, username: string, profileImage: string}
+   },
+   servers: {
+       serverId: {serverId: int, serverName: string, serverImage: string},
+       // more servers...
+   },
+   currentServer: { 
+       serverId: { 
+           serverId : int, 
+           serverName: string, 
+           serverImage : string, 
+           serverChannels : { 
+               channelId : { channelId : int, channelName : string }, 
+               // more channels...
+           }, 
+           serverMembers : {membersObj}, 
+           currentChannel : { channelId : { channelObj } }
+       }
+   },
+   dmRooms: {
+       dmRoomId: {dmRoomId:int, dmRoomMembers: []}, 
+       // more dmRooms...
+   },
+   messages: {
+       channelId: int, 
+       channelMessages: [{messageId: int}]
+       // more messages...
+   }
 }
+
 ```
 
 
