@@ -4,11 +4,11 @@
 
 # Home Page, 
 ## non logged in user
-* state: {
-* session: {}
-* servers: {}
-* currentServer: {}
-* dmRooms: {}
+state: {
+    * session: {}
+    * servers: {}
+    * currentServer: {}
+    * dmRooms: {}
 }
 
 
