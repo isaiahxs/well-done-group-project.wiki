@@ -9,7 +9,7 @@
 | userId     | integer   | not null, primary key     |
 | first_name  | string    | not null                 |
 | last_name   | string    | not null                 |
-| username    | string    | not null, unique                |
+| username    | string    | not null, unique         |
 | email       | string    | not null, unique |
 | created_at  | datetime  | not null                  |
 | updated-at  | datetime  | not null                  |
@@ -47,8 +47,8 @@
 | clapId        | integer   | not null, primary key          |
 | userId        | integer   | not null,  foreign key         |
 | storyId       | integer   | not null, foreign key          |
-| fauxTweetId   | integer   | indexed, foreign key           |
-| fauxCommentId | integer   | indexed, foreign key           |
+| created_at    | datetime  | not null              |
+| updated-at    | datetime  | not null              |
 
 * `userId` references `users` table
 * `storyId` references `stories` table
