@@ -3,15 +3,15 @@
 Well-Done, a Medium clone, is a website for users to share stories, engage in discussions, follow authors, and show appreciation for content through likes (aka claps).
 
 1. New account creation, log in, log out, and guest/demo login
-   - Users can sign up, log in, and log out.
+   - Users can sign up and create their accounts, log in, and log out.
    - Users can use a demo log in to try the site.
    - Certain features require users to be logged in (posting stories, commenting, etc).
    - Logged-in users are directed to their profile page, which displays their stories.
    - Logged-out users are directed to a page displaying several recent stories.
 
 2. Stories
-   - Logged-in users can post stories.
-   - Logged-in users can edit and delete their **own** stories.
+   - Logged-in users can create new stories.
+   - Logged-in users can update and delete their **own** stories.
    - All users can view a selection of stories.
    - If the user is logged in and following authors, then a personalized feed will display (see #4).
 
