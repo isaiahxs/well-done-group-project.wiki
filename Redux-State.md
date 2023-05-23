@@ -1,4 +1,4 @@
-# Example Redux State
+# Example Slices of State
 
 
 # Home Page
