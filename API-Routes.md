@@ -9,8 +9,10 @@ This web app uses the following API routes to dynamically update the page to cre
 
 - Method: GET
 - URL: `/api/session`
-- Body: Returns ```
-{ session: { user: { id: int, username: string, profileImage: string}}}```
+- Body: Returns 
+```
+{ session: { user: { id: int, username: string, profileImage: string}}}
+```
 
 #### Log In a User
 
