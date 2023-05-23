@@ -18,10 +18,14 @@ This web app uses the following API routes to dynamically update the page to cre
 
 - Method: POST
 - URL: `/api/session`
-- Body: Sends 
-
+- Body: 
+Sends 
 ```
-{ username: string, password: string } Returns { session: { user: { id: int, username: string, profileImage: string}}}
+{ username: string, password: string } 
+```
+Returns 
+```
+{ session: { user: { id: int, username: string, profileImage: string}}}
 ```
 
 
