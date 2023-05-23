@@ -1,13 +1,19 @@
 # Example Redux State
 
 
-# Home Page 
+# Home Page
 
 ## Non logged in user
 ```
 state: {
    session: {},
-   stories: {},
+   stories: {
+   storyId: { id : int, authorId: int, title : string, content: string, storyImage : string }, 
+       // more stories...
+   tags: {
+       tagId : { id : int, name : string }, 
+   },
+},
 }
 ```
 
@@ -18,11 +24,11 @@ state: {
        user: { id: int, username: string, profileImage: string}
    },
    stories: { 
-       story : { id : int, title : string, storyImage : string }, 
+       storyId : { id : int, authorId: int, title : string, content: string, storyImage : string }, 
        // more stories...
    },
    tags: {
-       tag : { id : int, name : string }, 
+       tagId : { id : int, name : string }, 
    },
 }
 
@@ -34,21 +40,22 @@ state: {
        user: {id: int, username: string, profileImage: string}
    },
    stories: { 
-       story : { id : int, title : string, storyImage : string }, 
+       storyId : { id : int, title : string, storyImage : string }, 
        // more stories...
    },
    tags: {
-       tab : { id : int, name : string }, 
+       tagId : { id : int, name : string }, 
    },
    currentStory: { 
        storyId: { 
            id : int, 
            title: string, 
+           content: string,
            storyImages : {
-                  storyImage : { id : int, altTag : string },  
+                  storyImage : { id : int, url: string, altTag : string },  
                   // more storyImages...
            tags : { 
-               tag : { tagId : int, name : string }, 
+               tagId : { tagId : int, name : string }, 
                // more tags...
            }, 
            claps : {aggregate}, 
@@ -58,20 +65,21 @@ state: {
 }
 
 ```
-# Clicking on a story
+# Clicking on an author
 ```
 state: {
    session: { 
        user: {id: int, username: string, profileImage: string}
    },
    stories: { 
-       story : { id : int, title : string, storyImage : string }, 
-       // more stories...
+       storyId : { id : int, title : string, storyImage : string }, 
+       // all the stories by this author...
    },
    tags: {
-       tab : { id : int, name : string }, 
+       tagId : { id : int, name : string }, 
+       // all the tags related to this author's stories...
    },
-   currentStory: { 
+   currentStory: { //last story that was accessed
        storyId: { 
            id : int, 
            title: string, 
@@ -117,7 +125,7 @@ state: {
          updated_at: "2023-05-21T11:45:00Z"
       },
       3: {
-         user_id: 3,https://docs.github.com/github/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax
+         user_id: 3,
          first_name: "Mike",
          last_name: "Johnson",
          username: "mikejohnson",
