@@ -54,3 +54,17 @@
 * `storyId` references `stories` table
 * `commentId` references `comments` table
 * NOTE: users can leave _multiple_ claps on a singular story!
+
+## `story images`
+
+| column name   | data type | details               |
+|---------------|-----------|-----------------------|
+| commentId     | integer   | not null, primary key |
+| content       | string    | not null              |
+| url        | string   | not null |
+| position      | integer  | not null |
+| storyId       | integer   | not null, foreign key |
+| created_at    | datetime  | not null              |
+| updated-at    | datetime  | not null              |
+
+* `storyId` references `story` table
