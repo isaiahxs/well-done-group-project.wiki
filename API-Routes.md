@@ -9,19 +9,29 @@ This web app uses the following API routes to dynamically update the page to cre
 
 - Method: GET
 - URL: `/api/session`
-- Body: Returns ```{ session: { user: { id: int, username: string, profileImage: string}}}```
+- Body: Returns ```
+{ session: { user: { id: int, username: string, profileImage: string}}}```
 
 #### Log In a User
 
 - Method: POST
 - URL: `/api/session`
-- Body: Sends { username: string, password: string } Returns { session: { user: { id: int, username: string, profileImage: string}}}
+- Body: Sends 
+
+```
+{ username: string, password: string } Returns { session: { user: { id: int, username: string, profileImage: string}}}
+```
+
 
 #### Sign Up a User
 
 - Method: POST
 - URL: `/api/users`
-- Body: Sends { first_name: string, last_name: string, username: string, email: string, password: string } Returns { session: { user: { id: int, username: string, profileImage: string}}}
+- Body: Sends 
+```
+{ first_name: string, last_name: string, username: string, email: string, password: string } Returns { session: { user: { id: int, username: string, profileImage: string}}}
+```
+
 
 ## Stories (CRUD features, and viewing feed)
 
@@ -31,7 +41,10 @@ This web app uses the following API routes to dynamically update the page to cre
 
 - Method: GET
 - URL: `/api/stories`
-- Body: Returns { stories: { storyId : { id : int, authorId: int, title : string, content: string, storyImage : string }}, tags: { tagId : { id : int, name : string }}}
+- Body: Returns 
+`
+{ stories: { storyId : { id : int, authorId: int, title : string, content: string, storyImage : string }}, tags: { tagId : { id : int, name : string }}}
+`
 
 #### Get all Stories owned by the Current User
 
