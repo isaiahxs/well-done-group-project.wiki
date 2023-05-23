@@ -1,6 +1,8 @@
  # **Schema Diagram**
 
-![db schema medium clone](https://github.com/isaiahxs/well-done-group-project/assets/106289871/4566b73b-ccf8-4ead-93b1-255989487a92)
+![db schema medium clone]
+![Screen Shot 2023-05-23 at 6 56 16 PM](https://github.com/isaiahxs/well-done-group-project/assets/106289871/96900937-ec34-4a2f-b587-7156414d9bdf)
+ 
 
 ## `users`
 
