@@ -104,7 +104,7 @@ As a logged-in user, I want to be able to delete my own stories.
 
 ### Create Comment
 
-As a logged-in user, I want to be able to post comments on stories.
+As a logged-in user, I want to be able to post comments on stories that I am not the author of.
 
 **Scenario:**
 
@@ -115,7 +115,7 @@ As a logged-in user, I want to be able to post comments on stories.
 
 ### Read Comment
 
-As a logged-in user, I want to be able to view comments on stories
+I want to be able to view comments on stories whether I am logged in or not
 
 **Scenario:**
 
