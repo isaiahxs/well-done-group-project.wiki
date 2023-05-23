@@ -19,18 +19,13 @@ state: {
    session: { 
        user: {userId: int, username: string, profileImage: string}
    },
-   servers: { 
-       serverId : { serverId : int, serverName : string, serverImage : string }, 
-       // more servers...
+   stories: { 
+       story : { storyId : int, storyTitle : string, storyImage : string }, 
+       // more stories...
    },
-   currentServer: {},
-   dmRooms: { 
-       dmRoomId: { 
-           dmRoomId:int, 
-           dmRoomMembers: [] 
-       },
-       // more dmRooms...
-   }
+   tags: {
+       tab : { tagId : int, name : string }, 
+   },
 }
 
 ```
@@ -40,62 +35,59 @@ state: {
    session: { 
        user: {userId: int, username: string, profileImage: string}
    },
-   servers: {
-       serverId: {serverId: int, serverName: string, serverImage: string},
-       // more servers...
+   stories: { 
+       story : { storyId : int, storyTitle : string, storyImage : string }, 
+       // more stories...
    },
-   currentServer: { 
-       serverId: { 
-           serverId : int, 
-           serverName: string, 
-           serverImage : string, 
-           serverChannels : { 
-               channelId : { channelId : int, channelName : string }, 
-               // more channels...
+   tags: {
+       tab : { tagId : int, name : string }, 
+   },
+   currentStory: { 
+       storyId: { 
+           id : int, 
+           title: string, 
+           storyImages : {
+                  storyImage : { id : int, altTag : string },  
+                  // more storyImages...
+           tags : { 
+               tag : { tagId : int, name : string }, 
+               // more tags...
            }, 
-           serverMembers : {membersObj}, 
-           currentChannel : { channelId : { channelObj } }
+           claps : {aggregate}, 
+           authorId : userId: int, username: string, profileImage: string
        }
    },
-   dmRooms: {
-       dmRoomId: {dmRoomId:int, dmRoomMembers: []}, 
-       // more dmRooms...
-   }
 }
 
 ```
-# Clicking on a channel
+# Clicking on a story
 ```
 state: {
    session: { 
        user: {userId: int, username: string, profileImage: string}
    },
-   servers: {
-       serverId: {serverId: int, serverName: string, serverImage: string},
-       // more servers...
+   stories: { 
+       story : { storyId : int, storyTitle : string, storyImage : string }, 
+       // more stories...
    },
-   currentServer: { 
-       serverId: { 
-           serverId : int, 
-           serverName: string, 
-           serverImage : string, 
-           serverChannels : { 
-               channelId : { channelId : int, channelName : string }, 
-               // more channels...
+   tags: {
+       tab : { tagId : int, name : string }, 
+   },
+   currentStory: { 
+       storyId: { 
+           id : int, 
+           title: string, 
+           storyImages : {
+                  storyImage : { id : int, altTag : string },  
+                  // more storyImages...
+           tags : { 
+               tag : { tagId : int, name : string }, 
+               // more tags...
            }, 
-           serverMembers : {membersObj}, 
-           currentChannel : { channelId : { channelObj } }
+           claps : {aggregate}, 
+           authorId : userId: int, username: string, profileImage: string
        }
    },
-   dmRooms: {
-       dmRoomId: {dmRoomId:int, dmRoomMembers: []}, 
-       // more dmRooms...
-   },
-   messages: {
-       channelId: int, 
-       channelMessages: [{messageId: int}]
-       // more messages...
-   }
 }
 
 ```
