@@ -8,8 +8,6 @@
 state: {
    session: {},
    stories: {},
-   currentServer: {},
-   dmRooms: {}
 }
 ```
 
@@ -17,30 +15,30 @@ state: {
 ```
 state: {
    session: { 
-       user: {userId: int, username: string, profileImage: string}
+       user: { id: int, username: string, profileImage: string}
    },
    stories: { 
-       story : { storyId : int, storyTitle : string, storyImage : string }, 
+       story : { id : int, title : string, storyImage : string }, 
        // more stories...
    },
    tags: {
-       tab : { tagId : int, name : string }, 
+       tag : { id : int, name : string }, 
    },
 }
 
 ```
-# Clicking on a server
+# Clicking on a story
 ```
 state: {
    session: { 
-       user: {userId: int, username: string, profileImage: string}
+       user: {id: int, username: string, profileImage: string}
    },
    stories: { 
-       story : { storyId : int, storyTitle : string, storyImage : string }, 
+       story : { id : int, title : string, storyImage : string }, 
        // more stories...
    },
    tags: {
-       tab : { tagId : int, name : string }, 
+       tab : { id : int, name : string }, 
    },
    currentStory: { 
        storyId: { 
@@ -64,14 +62,14 @@ state: {
 ```
 state: {
    session: { 
-       user: {userId: int, username: string, profileImage: string}
+       user: {id: int, username: string, profileImage: string}
    },
    stories: { 
-       story : { storyId : int, storyTitle : string, storyImage : string }, 
+       story : { id : int, title : string, storyImage : string }, 
        // more stories...
    },
    tags: {
-       tab : { tagId : int, name : string }, 
+       tab : { id : int, name : string }, 
    },
    currentStory: { 
        storyId: { 
@@ -81,11 +79,11 @@ state: {
                   storyImage : { id : int, altTag : string },  
                   // more storyImages...
            tags : { 
-               tag : { tagId : int, name : string }, 
+               tag : { id : int, name : string }, 
                // more tags...
            }, 
            claps : {aggregate}, 
-           authorId : userId: int, username: string, profileImage: string
+           authorId : id: int, username: string, profileImage: string
        }
    },
 }
