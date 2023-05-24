@@ -111,6 +111,63 @@ Response
 
 ```
 
+Create a new Story
+
+- Method: POST
+- URL: /api/stories
+- Body:
+Request 
+```json
+{ 
+  "authorId": "int", 
+  "title": "string", 
+  "content": "string", 
+  "storyImage": "string" 
+}
+```
+
+Response
+```json
+{ 
+  "storyId": {
+    "id": "int", 
+    "authorId": "int", 
+    "title": "string", 
+    "content": "string", 
+    "storyImage": "string"
+  }
+}
+```
+
+#### Update an existing Story
+
+- Method: PUT
+- URL: /api/stories/{storyId}
+- Body:
+Request 
+```json
+{ 
+  "authorId": "int", 
+  "title": "string", 
+  "content": "string", 
+  "storyImage": "string" 
+}
+
+```
+
+Response
+```json
+{ 
+  "storyId": {
+    "id": "int", 
+    "authorId": "int", 
+    "title": "string", 
+    "content": "string", 
+    "storyImage": "string"
+  }
+}
+```
+
 
 #### Get all Stories owned by the Current User
 
