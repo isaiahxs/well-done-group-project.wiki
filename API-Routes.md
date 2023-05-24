@@ -28,12 +28,23 @@ This web app uses the following API routes to dynamically update the page to cre
 - URL: `/api/session`
 - Body: 
 Sends 
-```
-{ username: string, password: string } 
+```json
+{
+  "username": "string", 
+  "password": "string"
+}
 ```
 Returns 
-```
-{ session: { user: { id: int, username: string, profileImage: string}}}
+```json
+{
+  "session": { 
+    "user": { 
+      "id": "int", 
+      "username": "string", 
+      "profileImage": "string"
+    }
+  }
+}
 ```
 
 
@@ -42,8 +53,28 @@ Returns
 - Method: POST
 - URL: `/api/users`
 - Body: Sends 
+```json
+{ 
+  "first_name": "string", 
+  "last_name": "string", 
+  "username": "string", 
+  "email": "string", 
+  "password": "string" 
+} 
+
 ```
-{ first_name: string, last_name: string, username: string, email: string, password: string } Returns { session: { user: { id: int, username: string, profileImage: string}}}
+Returns
+```json
+{ 
+  "session": { 
+    "user": { 
+      "id": "int", 
+      "username": "string", 
+      "profileImage": "string"
+    }
+  }
+}
+
 ```
 
 
@@ -56,15 +87,53 @@ Returns
 - Method: GET
 - URL: `/api/stories`
 - Body: Returns 
-`
-{ stories: { storyId : { id : int, authorId: int, title : string, content: string, storyImage : string }}, tags: { tagId : { id : int, name : string }}}
-`
+```json
+{ 
+  "stories": { 
+    "storyId" : { 
+      "id" : "int", 
+      "authorId": "int", 
+      "title" : "string", 
+      "content": "string", 
+      "storyImage" : "string" 
+    }
+  }, 
+  "tags": { 
+    "tagId" : { 
+      "id" : "int", 
+      "name" : "string" 
+    }
+  }
+}
+
+```
+
 
 #### Get all Stories owned by the Current User
 
 - Method: GET
 - URL: `/api/stories/current`
-- Body: Returns { stories: { storyId : { id : int, authorId: int, title : string, content: string, storyImage : string }}, tags: { tagId : { id : int, name : string }}} for the current user's stories
+- Body: Returns 
+```json
+{ 
+  "stories": { 
+    "storyId" : { 
+      "id" : "int", 
+      "authorId": "int", 
+      "title" : "string", 
+      "content": "string", 
+      "storyImage" : "string" 
+    }
+  }, 
+  "tags": { 
+    "tagId" : { 
+      "id" : "int", 
+      "name" : "string" 
+    }
+  }
+}
+
+```
 
 ## Commenting on Stories
 
@@ -74,32 +143,89 @@ Returns
 
 - Method: GET
 - URL: `/api/reviews/current`
-- Body:  Returns { comments: { commentId : { id : int, authorId: int, content: string, createdAt: datetime }}} for the current user's comments
+- Body:  Returns 
+```json
+{ 
+  "comments": { 
+    "commentId" : { 
+      "id" : "int", 
+      "authorId": "int", 
+      "content": "string", 
+      "createdAt": "datetime" 
+    }
+  }
+}
 
+```
 #### Get all Comments by a Story's ID
 
 - Method: GET
 - URL: `/api/story/:storyId`
 - IMPORTANT TO NOTE: that URL doesn't change since the comments are a modal that come from the right side of the page
-- Body: Returns { comments: { commentId : { id : int, authorId: int, content: string, createdAt: datetime }}} for the comments of the story with :storyId
+- Body: Returns 
+```json
+{ 
+  "comments": { 
+    "commentId" : { 
+      "id" : "int", 
+      "authorId": "int", 
+      "content": "string", 
+      "createdAt": "datetime" 
+    }
+  }
+}
+
+```
 
 #### Create a comment for a Story based on the Story's ID
 
 - Method: POST
 - URL: `/api/story/:storyId/comments`
-- Body: Sends { content: string } Returns { comments: { commentId : { id : int, authorId: int, content: string, createdAt: datetime }}} for the new comment
+- Body: Sends 
+```json
+{ 
+  "content": "string" 
+} 
+
+```
 
 #### Edit a comment
 
 - Method: PUT
 - URL: `/api/comments/:commentId`
-- Body: Sends { content: string } Returns { comments: { commentId : { id : int, authorId: int, content: string, createdAt: datetime }}} for the updated comment
+- Body: Sends 
+```json
+{
+  "content": "string"
+} 
+
+```
+Returns 
+```json
+{ 
+  "comments": { 
+    "commentId" : { 
+      "id" : "int", 
+      "authorId": "int", 
+      "content": "string", 
+      "createdAt": "datetime" 
+    }
+  }
+}
+
+
+```
 
 #### Delete a comment
 
 - Method: DELETE
 - URL: `/api/comment/:commentId`
-- Body: Returns { comments: null } and removes the comment with :commentId from the database
+- Body: Returns 
+```json
+{
+  "comments": null
+}
+```
 
 ## Clapping Stories
 
@@ -109,13 +235,43 @@ Returns
 
 - Method: POST
 - URL: `/api/stories/:storyId/claps`
-- Body: Sends { } Returns { claps: { clapId : { id : int, userId: int, storyId: int }}} for the new clap
+- Body: Sends 
+```json
+{ }
+``` Returns 
+```json
+{ 
+  "claps": { 
+    "clapId" : { 
+      "id" : "int", 
+      "userId": "int", 
+      "storyId": "int"
+    }
+  }
+}
+
+```
 
 #### Delete a clap
 
 - Method: DELETE
 - URL: `/api/stories/:storyId/claps/:clapId`
-- Body: Sends { userId: int } Returns { claps: null } and removes the clap from the story with :storyId by the user with userId
+- Body: Sends 
+```json
+{
+  "userId": "int"
+} 
+
+```
+
+Returns 
+```json
+{
+  "claps": null
+}
+
+```
+
 
 ## Follows and Feed
 
@@ -125,19 +281,57 @@ Returns
 
 - Method: POST
 - URL: `/api/users/:userId/follow`
-- Body: Sends { } Returns { followers: { followerId : { id: int, followerId: int, followingId: int }}} for the new follower
+- Body: Sends 
+```json
+{ }
+``` Returns 
+```json
+{ 
+  "followers": { 
+    "followerId" : { 
+      "id": "int", 
+      "followerId": "int", 
+      "followingId": "int"
+    }
+  }
+}
 
+```
 #### Unfollow another user
 
 - Method: DELETE
 - URL: `/api/users/:userId/follow`
-- Body: Sends { userId: int } Returns { followers: null } and removes the follower from the user with userId
+- Body: Sends 
+```json
+{
+  "userId": "int"
+} 
+``` Returns 
+```json
+{
+  "followers": null
+}
+```
 
 #### Get feed
 
 - Method: GET
 - URL: `/api/feed`
-- Body: none
+- Body: 
+```json
+{ 
+  "feed": { 
+    "storyId" : { 
+      "id" : "int", 
+      "authorId": "int", 
+      "title": "string", 
+      "content": "string", 
+      "storyImage" : "string",
+      "createdAt": "datetime"
+    }
+  }
+}
+```
 
 
 
