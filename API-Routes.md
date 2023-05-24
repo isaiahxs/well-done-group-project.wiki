@@ -139,6 +139,35 @@ Response
 
 ```
 
+
+#### Create a story
+
+- Method: POST
+- URL: `/api/stories`
+- Body: 
+Response 
+Redirects to new story
+```json
+{ 
+  "stories": { 
+    "storyId" : { 
+      "id" : "int", 
+      "authorId": "int", 
+      "title" : "string", 
+      "content": "string", 
+      "storyImage" : "string" 
+    }
+  }, 
+  "tags": { 
+    "tagId" : { 
+      "id" : "int", 
+      "name" : "string" 
+    }
+  }
+}
+
+```
+
 ## Commenting on Stories
 
 ### Endpoints needed:
