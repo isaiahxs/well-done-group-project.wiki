@@ -156,7 +156,8 @@ Response
       "id" : "int", 
       "authorId": "int", 
       "content": "string", 
-      "createdAt": "datetime" 
+      "createdAt": "datetime", 
+      "updatedAt": "datetime" 
     }
   }
 }
@@ -176,7 +177,8 @@ Response
       "id" : "int", 
       "authorId": "int", 
       "content": "string", 
-      "createdAt": "datetime" 
+      "createdAt": "datetime", 
+      "updatedAt": "datetime" 
     }
   }
 }
@@ -216,7 +218,8 @@ Response
       "id" : "int", 
       "authorId": "int", 
       "content": "string", 
-      "createdAt": "datetime" 
+      "createdAt": "datetime", 
+      "updatedAt": "datetime" 
     }
   }
 }
@@ -344,7 +347,8 @@ Request
       "title": "string", 
       "content": "string", 
       "storyImage" : "string",
-      "createdAt": "datetime"
+      "createdAt": "datetime", 
+      "updatedAt": "datetime"
     }
   }
 }
