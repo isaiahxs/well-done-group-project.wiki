@@ -9,7 +9,8 @@ This web app uses the following API routes to dynamically update the page to cre
 
 - Method: GET
 - URL: `/api/session`
-- Body: Returns 
+- Body:  
+Response
 ```json
 {
   "session": { 
@@ -27,14 +28,14 @@ This web app uses the following API routes to dynamically update the page to cre
 - Method: POST
 - URL: `/api/session`
 - Body: 
-Sends 
+Request 
 ```json
 {
   "username": "string", 
   "password": "string"
 }
 ```
-Returns 
+Response 
 ```json
 {
   "session": { 
@@ -52,7 +53,8 @@ Returns
 
 - Method: POST
 - URL: `/api/users`
-- Body: Sends 
+- Body: 
+Request 
 ```json
 { 
   "first_name": "string", 
@@ -63,7 +65,7 @@ Returns
 } 
 
 ```
-Returns
+Response
 ```json
 { 
   "session": { 
@@ -86,7 +88,8 @@ Returns
 
 - Method: GET
 - URL: `/api/stories`
-- Body: Returns 
+- Body: 
+Response 
 ```json
 { 
   "stories": { 
@@ -113,7 +116,8 @@ Returns
 
 - Method: GET
 - URL: `/api/stories/current`
-- Body: Returns 
+- Body: 
+Response 
 ```json
 { 
   "stories": { 
@@ -143,7 +147,8 @@ Returns
 
 - Method: GET
 - URL: `/api/reviews/current`
-- Body:  Returns 
+- Body:  
+Response 
 ```json
 { 
   "comments": { 
@@ -162,7 +167,8 @@ Returns
 - Method: GET
 - URL: `/api/story/:storyId`
 - IMPORTANT TO NOTE: that URL doesn't change since the comments are a modal that come from the right side of the page
-- Body: Returns 
+- Body: 
+Response 
 ```json
 { 
   "comments": { 
@@ -181,7 +187,8 @@ Returns
 
 - Method: POST
 - URL: `/api/story/:storyId/comments`
-- Body: Sends 
+- Body: 
+Request 
 ```json
 { 
   "content": "string" 
@@ -193,14 +200,15 @@ Returns
 
 - Method: PUT
 - URL: `/api/comments/:commentId`
-- Body: Sends 
+- Body: 
+Request 
 ```json
 {
   "content": "string"
 } 
 
 ```
-Returns 
+Response 
 ```json
 { 
   "comments": { 
@@ -220,7 +228,8 @@ Returns
 
 - Method: DELETE
 - URL: `/api/comment/:commentId`
-- Body: Returns 
+- Body: 
+Response 
 ```json
 {
   "comments": null
@@ -235,10 +244,12 @@ Returns
 
 - Method: POST
 - URL: `/api/stories/:storyId/claps`
-- Body: Sends 
+- Body: 
+Request 
 ```json
 { }
-``` Returns 
+``` 
+Response 
 ```json
 { 
   "claps": { 
@@ -256,7 +267,8 @@ Returns
 
 - Method: DELETE
 - URL: `/api/stories/:storyId/claps/:clapId`
-- Body: Sends 
+- Body: 
+Request 
 ```json
 {
   "userId": "int"
@@ -264,7 +276,7 @@ Returns
 
 ```
 
-Returns 
+Response 
 ```json
 {
   "claps": null
@@ -281,10 +293,12 @@ Returns
 
 - Method: POST
 - URL: `/api/users/:userId/follow`
-- Body: Sends 
+- Body: 
+Request 
 ```json
 { }
-``` Returns 
+``` 
+Response 
 ```json
 { 
   "followers": { 
@@ -301,12 +315,14 @@ Returns
 
 - Method: DELETE
 - URL: `/api/users/:userId/follow`
-- Body: Sends 
+- Body: 
+Request 
 ```json
 {
   "userId": "int"
 } 
-``` Returns 
+``` 
+Response 
 ```json
 {
   "followers": null
@@ -318,6 +334,7 @@ Returns
 - Method: GET
 - URL: `/api/feed`
 - Body: 
+Request
 ```json
 { 
   "feed": { 
