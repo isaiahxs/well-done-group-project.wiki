@@ -308,7 +308,7 @@ Response
     "followerId" : { 
       "id": "int", 
       "followerId": "int", 
-      "followingId": "int"
+      "authorId": "int"
     }
   }
 }
