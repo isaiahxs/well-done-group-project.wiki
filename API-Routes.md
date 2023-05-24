@@ -264,7 +264,7 @@ Response
 Response 
 ```json
 {
-  "comments": null
+
 }
 ```
 
@@ -311,7 +311,7 @@ Request
 Response 
 ```json
 {
-  "claps": null
+
 }
 
 ```
@@ -333,12 +333,10 @@ Request
 Response 
 ```json
 { 
-  "followers": { 
-    "followerId" : { 
-      "id": "int", 
-      "followerId": "int", 
-      "authorId": "int"
-    }
+  "followerId" : { 
+    "id": "int", 
+    "followerId": "int", 
+    "authorId": "int"
   }
 }
 
@@ -357,7 +355,7 @@ Request
 Response 
 ```json
 {
-  "followers": null
+
 }
 ```
 
