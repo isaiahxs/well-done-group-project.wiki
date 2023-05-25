@@ -21,9 +21,9 @@
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
+| authorId    | integer   | not null, foreign key |
 |  title      | string    | not null              |
 | content     | string    | not null              |
-| authorId    | integer   | not null, foreign key |
 | created_at  | datetime  | not null              |
 | updated-at  | datetime  | not null              |
 
@@ -34,9 +34,9 @@
 | column name   | data type | details               |
 |---------------|-----------|-----------------------|
 | id            | integer   | not null, primary key |
-| content       | string    | not null              |
 | userId        | integer   | not null, foreign key |
 | storyId       | integer   | not null, foreign key |
+| content       | string    | not null              |
 | created_at    | datetime  | not null              |
 | updated-at    | datetime  | not null              |
 
