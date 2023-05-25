@@ -12,6 +12,7 @@
 | last_name   | string    | not null                 |
 | username    | string    | not null, unique         |
 | email       | string    | not null, unique |
+| password      | string    | not null |
 | profile_image | string    |                |
 | created_at  | datetime  | not null                  |
 | updated-at  | datetime  | not null                  |
