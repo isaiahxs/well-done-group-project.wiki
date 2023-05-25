@@ -7,11 +7,12 @@
 
 | column name | data type | details                   |
 |-------------|-----------|---------------------------|
-| userId     | integer   | not null, primary key     |
+| id          | integer   | not null, primary key     |
 | first_name  | string    | not null                 |
 | last_name   | string    | not null                 |
 | username    | string    | not null, unique         |
 | email       | string    | not null, unique |
+| profile_image | string    |                |
 | created_at  | datetime  | not null                  |
 | updated-at  | datetime  | not null                  |
 
@@ -19,7 +20,8 @@
 
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
-| storyId     | integer   | not null, primary key |
+| id          | integer   | not null, primary key |
+|  title      | string    | not null              |
 | content     | string    | not null              |
 | authorId    | integer   | not null, foreign key |
 | created_at  | datetime  | not null              |
@@ -31,7 +33,7 @@
 
 | column name   | data type | details               |
 |---------------|-----------|-----------------------|
-| commentId     | integer   | not null, primary key |
+| id            | integer   | not null, primary key |
 | content       | string    | not null              |
 | userId        | integer   | not null, foreign key |
 | storyId       | integer   | not null, foreign key |
@@ -45,7 +47,7 @@
 
 | column name   | data type | details                        |
 |---------------|-----------|--------------------------------|
-| clapId        | integer   | not null, primary key          |
+| id            | integer   | not null, primary key          |
 | userId        | integer   | not null,  foreign key         |
 | storyId       | integer   | not null, foreign key          |
 | created_at    | datetime  | not null              |
@@ -56,12 +58,23 @@
 * `commentId` references `comments` table
 * NOTE: users can leave _multiple_ claps on a singular story!
 
+## `followers`
+
+| column name   | data type | details               |
+|---------------|-----------|-----------------------|
+| id     | integer   | not null, primary key |
+| followerId       | integer   | not null, foreign key |
+| authorId       | integer   | not null, foreign key |
+| created_at    | datetime  | not null              |
+
+* `followerId` references `users` table
+* `authorId` references `users` table
+
 ## `story images`
 
 | column name   | data type | details               |
 |---------------|-----------|-----------------------|
-| commentId     | integer   | not null, primary key |
-| content       | string    | not null              |
+| id     | integer   | not null, primary key |
 | url        | string   | not null |
 | position      | integer  | not null |
 | storyId       | integer   | not null, foreign key |
@@ -69,3 +82,23 @@
 | updated-at    | datetime  | not null              |
 
 * `storyId` references `story` table
+
+## `tags`
+
+| column name   | data type | details               |
+|---------------|-----------|-----------------------|
+| id            | integer   | not null, primary key |
+| type          | text   | not null|
+| created_at    | datetime  | not null              |
+
+## `storyTags`
+
+| column name   | data type | details               |
+|---------------|-----------|-----------------------|
+| id            | integer   | not null, primary key |
+| tagId         | integer   | not null, foreign key |
+| storyId       | integer   | not null, foreign key |
+| created_at    | datetime  | not null              |
+
+* `storyId` references `story` table
+* `tagId` references `tag` table
