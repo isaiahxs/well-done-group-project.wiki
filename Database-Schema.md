@@ -66,7 +66,6 @@
 | id     | integer   | not null, primary key |
 | followerId       | integer   | not null, foreign key |
 | authorId       | integer   | not null, foreign key |
-| created_at    | datetime  | not null              |
 
 * `followerId` references `users` table
 * `authorId` references `users` table
@@ -76,9 +75,9 @@
 | column name   | data type | details               |
 |---------------|-----------|-----------------------|
 | id     | integer   | not null, primary key |
+| storyId       | integer   | not null, foreign key |
 | url        | string   | not null |
 | position      | integer  | not null |
-| storyId       | integer   | not null, foreign key |
 | created_at    | datetime  | not null              |
 | updated-at    | datetime  | not null              |
 
@@ -90,7 +89,7 @@
 |---------------|-----------|-----------------------|
 | id            | integer   | not null, primary key |
 | type          | text   | not null|
-| created_at    | datetime  | not null              |
+
 
 ## `storyTags`
 
@@ -99,7 +98,7 @@
 | id            | integer   | not null, primary key |
 | tagId         | integer   | not null, foreign key |
 | storyId       | integer   | not null, foreign key |
-| created_at    | datetime  | not null              |
+
 
 * `storyId` references `story` table
 * `tagId` references `tag` table
