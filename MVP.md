@@ -26,7 +26,7 @@ Well-Done, a Medium clone, is a website for users to share stories, engage in di
    - Users can see the latest stories from the authors they follow in their feed.
 
 5. Claps
-   - Logged-in users can give _multiple_ claps to stories and comments.
+   - Logged-in users can give _multiple_ claps to stories and a maximum of one clap per comment.
    - Logged-in users can remove their own claps from stories and comments.
    - All users can see the number of claps on a story or comment.
    - The author of a story cannot comment or clap their own story.
